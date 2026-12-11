@@ -1,224 +1,120 @@
-\# Student Attendance Management System
+# Student Attendance Management System
 
+## Project Overview
 
+The Student Attendance Management System is a native Android application designed to simplify and automate student attendance management.
 
-\## Project Overview
+The application allows users to register students, record date-wise attendance, edit existing attendance records, and calculate individual attendance percentages.
 
+It uses SQLite for local database storage and operates without an internet connection.
 
+## Features
 
-The Student Attendance Management System is a native Android
+- Interactive attendance dashboard
+- Student registration using name and register number
+- Duplicate register number validation
+- Date-wise attendance tracking
+- Present and Absent status selection
+- Edit previously recorded attendance
+- Daily attendance summary
+- Colour-coded attendance status
+- Attendance records in tabular format
+- Automatic attendance percentage calculation
+- Offline data storage
+- User-friendly interface
 
-application designed to simplify student attendance management.
+## Technologies Used
 
+- Kotlin
+- XML
+- SQLite
+- Android Studio
+- Android SDK
+- Gradle
 
+## Application Modules
 
-The application allows users to register students, mark daily
+### Dashboard
 
-attendance, edit existing attendance records and calculate
+Displays the total number of registered students and today's present and absent counts.
 
-individual attendance percentages.
+### Manage Students
 
+Allows users to register new students and view the list of registered students.
 
+### Mark Attendance
 
-It uses SQLite for local data storage and works without an
+Allows users to select a specific date and record attendance for each student. Previously saved attendance can also be viewed and modified.
 
-internet connection.
+### Attendance Records
 
+Displays student register numbers, names, date-wise attendance status, and overall attendance percentages in a scrollable table.
 
+## Database Design
 
-\## Key Features
+The application uses SQLite to store student information and attendance records.
 
+### Students Table
 
+- Student ID
+- Student Name
+- Register Number
 
-\- User-friendly dashboard
+### Attendance Table
 
-\- Student registration and management
+- Attendance ID
+- Student ID
+- Attendance Date
+- Attendance Status
 
-\- Duplicate register number validation
+## Attendance Percentage Calculation
 
-\- Date-wise attendance marking
+Attendance Percentage = (Present Days / Total Recorded Days) × 100
 
-\- Present and Absent status selection
+## Installation and Execution
 
-\- View previously recorded attendance
+1. Clone the repository:
 
-\- Edit and update attendance
+   ```bash
+   git clone https://github.com/kamilcp1234-ops/StudentAttendanceSystem.git
+   ```
 
-\- Daily attendance summary
+2. Open the project in Android Studio.
+3. Complete Gradle synchronization.
+4. Select an Android emulator or physical Android device.
+5. Click Run to launch the application.
 
-\- Attendance records in tabular format
+## System Requirements
 
-\- Automatic attendance percentage calculation
+- Android Studio
+- Android 7.0 or above
+- Android emulator or physical Android device
 
-\- Offline database storage
+## Future Enhancements
 
-\- Professional and responsive user interface
+- Automatic identification of students with low attendance
+- Subject-wise attendance tracking
+- Monthly attendance analysis
+- Export attendance records to PDF and Excel
+- QR code-based attendance marking
+- Cloud backup and synchronization
 
+## Project Status
 
+- Application development completed
+- SQLite database integration completed
+- Tested using Android emulator
+- Android APK generated
+- Source code uploaded to GitHub
 
-\## Technologies Used
+## Developer
 
-
-
-| Technology | Purpose |
-
-|------------|---------|
-
-| Kotlin | Application logic |
-
-| XML | User interface design |
-
-| SQLite | Local database storage |
-
-| Android Studio | Application development |
-
-| Gradle | Build and dependency management |
-
-| Android SDK | Android application framework |
-
-
-
-\## Application Modules
-
-
-
-\### 1. Dashboard
-
-Displays the total number of students and today's present
-
-and absent counts.
-
-
-
-\### 2. Manage Students
-
-Allows users to register students using their names and
-
-unique register numbers.
-
-
-
-\### 3. Mark Attendance
-
-Allows users to select a date and mark students as present
-
-or absent. Previously recorded attendance can also be edited.
-
-
-
-\### 4. Attendance Records
-
-Displays student register numbers, names, date-wise
-
-attendance records and individual attendance percentages.
-
-
-
-\## Database Design
-
-
-
-The application uses SQLite with two tables:
-
-
-
-\### Students Table
-
-
-
-\- Student ID
-
-\- Student Name
-
-\- Register Number
-
-
-
-\### Attendance Table
-
-
-
-\- Attendance ID
-
-\- Student ID
-
-\- Attendance Date
-
-\- Attendance Status
-
-
-
-\## Installation and Execution
-
-
-
-1\. Clone the repository:
-
-
-
-&#x20;  git clone https://github.com/kamilcp1234-ops/StudentAttendanceSystem.git
-
-
-
-2\. Open the project in Android Studio.
-
-3\. Allow Gradle synchronization to complete.
-
-4\. Select an Android emulator or physical Android device.
-
-5\. Click Run to launch the application.
-
-
-
-\## System Requirements
-
-
-
-\- Android Studio
-
-\- Android 7.0 or above
-
-\- Android emulator or physical Android device
-
-
-
-\## Future Enhancements
-
-
-
-\- Export attendance reports to PDF and CSV.
-
-\- Subject-wise attendance management.
-
-\- Low attendance alerts.
-
-\- Student search and filtering.
-
-\- Secure cloud backup and synchronization.
-
-
-
-\## Project Status
-
-
-
-Completed and tested using the Android emulator.
-
-An installable Android APK has also been generated.
-
-
-
-\## Developer
-
-
-
-Kamil CP
-
-
+**Kamil CP**
 
 B.Tech - Artificial Intelligence and Machine Learning
 
-
-
 M. S. Ramaiah University of Applied Sciences
 
+## GitHub Repository
+
+https://github.com/kamilcp1234-ops/StudentAttendanceSystem
